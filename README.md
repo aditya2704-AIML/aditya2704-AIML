@@ -19,31 +19,51 @@ Currently strengthening my portfolio through hands-on capstone and mini projects
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
 
+**Concepts:** Exploratory Data Analysis · Data Cleaning · Feature Engineering · Data Visualization · Business Insights
+
+### 📈 Statistics
+**Concepts:** Descriptive Statistics · Probability · Probability Distributions · Hypothesis Testing · P-values · Confidence Intervals · Correlation · Covariance · Sampling
+
 ### 🗄️ Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Concepts:** Joins · Subqueries · Aggregate Functions · Window Functions · Data Cleaning with SQL
 
 ### 🤖 Machine Learning
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
-**Core concepts:** Regression · Classification · Clustering · Forecasting · Feature Engineering · Model Evaluation · Exploratory Data Analysis
+**Algorithms & Concepts:** Linear Regression · Logistic Regression · Decision Trees · Random Forest · KNN · K-Means Clustering · PCA · Anomaly Detection · Forecasting · Cross-Validation · Hyperparameter Tuning · Model Evaluation
 
 ### 🧠 Deep Learning
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 
-**Core concepts:** Neural Networks · Model Training · Validation · Overfitting and Regularization
+**Concepts:** Neural Networks · Perceptrons · MLPs · Activation Functions · Loss Functions · Backpropagation · Gradient Descent · CNNs · RNNs · LSTMs · Regularization
 
-### ✨ NLP & Generative AI
+### 💬 NLP & LLMs
 ![NLP](https://img.shields.io/badge/NLP-5A67D8?style=flat-square&logo=python&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white)
 
-**Core concepts:** Text Preprocessing · Sentiment Analysis · Text Classification · Prompt Engineering · Embeddings · Retrieval-Augmented Generation
+**Concepts:** Text Preprocessing · Text Vectorization · Word Embeddings · Word2Vec · GloVe · Sentiment Analysis · Text Classification · RNNs · LSTMs · Transformer Fundamentals · BERT · GPT
+
+### 👁️ Computer Vision
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+**Concepts:** Image Preprocessing · Image Classification · CNNs · Face Recognition · Object Detection Fundamentals
+
+### ✨ Generative AI
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-181717?style=flat-square&logo=github&logoColor=white)
+
+**Concepts:** Prompt Engineering · AI-Assisted Coding · Natural Language to SQL · AI-Assisted Data Analysis · LLM Applications · Generative AI Workflows
 
 ### 🛠️ Tools & Platforms
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
 ## 🚀 Featured Projects:
 - **Inventory Optimization & Demand Forecasting** – Forecasted SKU-level demand and supported inventory decisions using Python, feature engineering, and machine learning.
