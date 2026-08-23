@@ -1,85 +1,18 @@
-<!-- Profile README for Aditya Nag (aditya2704-AIML) -->
+# 💫 About Me:
+🔭 I’m currently working on Inventory demand forecasting and end-to-end data science projects in Python.<br>👯 I’m looking to collaborate on Beginner-friendly data science projects (NLP, forecasting, or analytics) where I can learn and contribute.<br>🤝 I’m looking for help with Improving my ML model design, code structure, and best practices for production-ready data pipelines.<br>🌱 I’m currently learning Python for data science, machine learning fundamentals, and practical SQL for analytics.<br>💬 Ask me about My capstone project on inventory optimization, or how I approach data cleaning and feature engineering in notebooks.<br>⚡ Fun fact I learn best by building real projects, so almost everything I study ends up as a GitHub repo.
 
-<h1 align="center">Hi, I'm Aditya 👋</h1>
-<h3 align="center">Aspiring Data Scientist | Python & Machine Learning Enthusiast</h3>
 
-<p align="center">
-  <a href="mailto:aditya4learning27@gmail.com">Email</a> •
-  <a href="https://github.com/aditya2704-AIML">GitHub</a>
-</p>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aditya-nag2704) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aditya4learning27@gmail.com) 
 
----
+# 💻 Tech Stack:
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=flat&logo=anaconda&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=flat&logo=streamlit&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=aditya2704-AIML&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=aditya2704-AIML&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=aditya2704-AIML&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-## 🚀 About Me
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=aditya2704-AIML&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
-- 🎓 Transitioning into data science / ML with a focus on Python and analytics.
-- 📊 Comfortable with **Python, Pandas, NumPy, SQL, Scikit-learn**.
-- 🧠 Interested in **NLP, forecasting, clustering, and predictive modeling**.
-- 💻 Regularly building projects in **Jupyter Notebook** and pushing them to GitHub.
-- 📈 Open to opportunities in **Data Science / ML Engineering**.
-
----
-
-## 🛠 Tech Stack
-
-- **Languages:** Python, SQL  
-- **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn  
-- **ML / DS:** Regression, Classification, Clustering, NLP, Time Series / Forecasting  
-- **Tools:** Jupyter Notebook, Git & GitHub, MySQL
-
----
-
-## 📊 GitHub Stats
-
-<!-- Replace username if needed; these images come from github-readme-stats -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aditya2704-AIML&show_icons=true&theme=radical" alt="Aditya's GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya2704-AIML&layout=compact&theme=radical" alt="Top Languages" />
-</p>
-
----
-
-## 📚 Highlight Projects
-
-### 📦 Inventory Optimization for E‑Commerce Warehouse (Capstone)
-Demand forecasting and inventory optimization for a large e‑commerce warehouse using RandomForest and rich feature engineering (pricing, promotions, competition, visibility, lags).  
-➡️ *Repo:* `Inventory-Optimization-for-an-E-Commerce-Warehouse-through-Demand-Forecast` (replace this with the actual link)
-
-### 🏥 Healthcare Readmission Prediction
-Predicts patient readmission risk using ML classification, handling imbalanced data and evaluation with metrics like ROC-AUC and F1.
-
-### 🎬 IMDB Sentiment NLP
-Performs sentiment analysis on movie reviews using NLP techniques (text preprocessing, tokenization/vectorization, ML models).
-
-### 🧠 CV Image Analysis
-Computer vision project (image preprocessing / feature extraction / deep learning) showcasing your interest in vision tasks.
-
-### 📊 Unsupervised Marketing Clusters
-Segmentation of customers using unsupervised learning (e.g., K-Means / clustering) for targeted marketing strategies.
-
-### 🛍 Retail Store MySQL Project
-SQL + database design project for a retail store, demonstrating your ability to work with relational schemas and analytical queries.
-
-> ✏️ Tip: Edit each bullet to add the actual GitHub link, short tech summary (libraries used), and main result (accuracy, business insight, etc.).
-
----
-
-## 📅 What I'm Currently Doing
-
-- 🔭 Working on data science capstone projects and end‑to‑end ML pipelines.
-- 🌱 Deepening skills in **NLP, forecasting, and model evaluation**.
-- 🧩 Practicing data structures & algorithms in Python.
-- 🧪 Exploring new datasets and Kaggle-style problems.
-
----
-
-## 📫 How to Reach Me
-
-- 📧 Email: **aditya4learning27@gmail.com**
-- 💻 GitHub: [@aditya2704-AIML](https://github.com/aditya2704-AIML)
-
-Thanks for stopping by 🙌  
-Feel free to explore my pinned repositories below!
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
