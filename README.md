@@ -1,5 +1,7 @@
 # 💫 About Me:
-🔭 I’m currently working on Inventory demand forecasting and end-to-end data science projects in Python.<br>👯 I’m looking to collaborate on Beginner-friendly data science projects (NLP, forecasting, or analytics) where I can learn and contribute.<br>🤝 I’m looking for help with Improving my ML model design, code structure, and best practices for production-ready data pipelines.<br>🌱 I’m currently learning Python for data science, machine learning fundamentals, and practical SQL for analytics.<br>💬 Ask me about My capstone project on inventory optimization, or how I approach data cleaning and feature engineering in notebooks.<br>⚡ Fun fact I learn best by building real projects, so almost everything I study ends up as a GitHub repo.
+I’m an aspiring Data Scientist with hands-on experience in Python, SQL, machine learning, and data analysis.
+I build end-to-end projects involving data cleaning, feature engineering, forecasting, NLP, clustering, and predictive modeling.
+Currently, I’m strengthening my portfolio through capstone and mini projects while preparing for data science opportunities.
 
 
 ## 🌐 Socials:
