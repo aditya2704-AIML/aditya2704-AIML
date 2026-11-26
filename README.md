@@ -65,11 +65,13 @@ Currently strengthening my portfolio through hands-on capstone and mini projects
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 
-## 🚀 Featured Projects:
-- **Inventory Optimization & Demand Forecasting** – Forecasted SKU-level demand and supported inventory decisions using Python, feature engineering, and machine learning.
-- **Healthcare Readmission Prediction** – Built a supervised learning workflow to predict patient readmission risk.
-- **IMDB Sentiment Analysis** – Developed an NLP pipeline for classifying movie review sentiment.
-- **Customer Segmentation** – Applied clustering techniques to identify meaningful customer groups for analysis.
+## 🚀 Featured Projects
+| Project | What it does | Tools used |
+|---|---|---|
+| [**Inventory Optimization & Demand Forecasting**](https://github.com/YOUR-USERNAME/Inventory-Optimization-for-an-E-Commerce-Warehouse-through-Demand-Forecast) | Predicts how much of each product (SKU) will sell. It then works out safety stock and when to reorder for an e-commerce warehouse. | Python, Feature Engineering, Random Forest |
+| [**Churn Prediction & Retention Strategy**](https://github.com/YOUR-USERNAME/Churn_Prediction_and_Retention_Strategy_for_a_Telecom-Provider) | Predicts which telecom customers are likely to leave, so the company can contact them early. | SMOTE, Hyperparameter Tuning, Stacking Ensemble |
+| [**Resume Screening (NLP)**](https://github.com/YOUR-USERNAME/Final_Expanded_Resume_Screening) | Cleans, scores and analyzes resumes to help recruiters decide. | Python, NLP, Data Validation |
+| [**Fraud Detection in Online Transactions**](https://github.com/YOUR-USERNAME/Fraud_Detection_in_Online_Transactions) | Spots fraudulent payments without using future data. It gives each one a calibrated probability and sorts it into a risk tier. | Python, ML, Probability Calibration (Platt) |
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=aditya2704-AIML&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
